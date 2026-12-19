@@ -4,7 +4,7 @@
 
 I work across the whole stack: React interfaces, .NET and Django APIs, and the access rules that keep every user's data where it belongs.
 
-[LinkedIn](https://www.linkedin.com/in/prateek-sharma-45851a201) · [LeetCode](https://leetcode.com/u/MrSharma144/) · [prateekps0123@gmail.com](mailto:prateekps0123@gmail.com)
+[Portfolio](https://mrsharma144.github.io) · [LinkedIn](https://www.linkedin.com/in/prateek-sharma-45851a201) · [LeetCode](https://leetcode.com/u/MrSharma144/) · [prateekps0123@gmail.com](mailto:prateekps0123@gmail.com)
 
 ## Projects
 
