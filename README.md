@@ -1,59 +1,38 @@
-# Hi, I'm Prateek Sharma
+<a href="https://mrsharma144.github.io"><img src="assets/banner.svg" width="100%" alt="Prateek Sharma, Software Engineer. I build everything between the button and the database. React, .NET, and Django."></a>
 
-**Software Engineer. I build everything between the button and the database.**
+**[See my portfolio](https://mrsharma144.github.io)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/prateek-sharma-45851a201) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/MrSharma144/) &nbsp;·&nbsp; [prateekps0123@gmail.com](mailto:prateekps0123@gmail.com)
 
-I work across the whole stack: React interfaces, .NET and Django APIs, and the access rules that keep every user's data where it belongs.
+I'm a full-stack engineer who cares about what happens after the click: who is asking, what they're allowed to see, and how quickly the right answer gets back to them.
 
-[Portfolio](https://mrsharma144.github.io) · [LinkedIn](https://www.linkedin.com/in/prateek-sharma-45851a201) · [LeetCode](https://leetcode.com/u/MrSharma144/) · [prateekps0123@gmail.com](mailto:prateekps0123@gmail.com)
+## What I've built
 
-## Projects
+<a href="https://github.com/MrSharma144/TrainEcom_Backend"><img src="assets/trainecom.svg" width="380" alt="TrainEcom. One checkout, many vendors. Each sees only their part."></a>
+<a href="https://github.com/MrSharma144/AI-Event-Concierge"><img src="assets/ai-event-concierge.svg" width="380" alt="AI Event Concierge. One sentence in. Venues, costs, and reasons out."></a>
 
-### [TrainEcom](https://github.com/MrSharma144/TrainEcom_Backend) · [Live demo](https://train-ecom-frontend.vercel.app/)
+**TrainEcom** is the API behind a multi-vendor marketplace: more than 90 endpoints, JWT sign-in, and role-based access for customers, vendors, and admins. Built with C#, .NET 8, Entity Framework Core, SQL Server, and Azure Blob Storage.<br>
+[Code](https://github.com/MrSharma144/TrainEcom_Backend) &nbsp;·&nbsp; [Live demo](https://train-ecom-frontend.vercel.app/)
 
-The API behind a multi-vendor marketplace. Customers check out once, every vendor gets only their part of the order, and admins see all of it.
+**AI Event Concierge** turns a one-sentence brief into event proposals you can compare, and keeps every user's history private. Built with React, Django REST Framework, PostgreSQL, and the Gemini API.<br>
+[Code](https://github.com/MrSharma144/AI-Event-Concierge) &nbsp;·&nbsp; [Live demo](https://ai-event-concierge-in.vercel.app/)
 
-- Designed orders so every item has its own vendor and status, which lets vendors work independently while admins follow the whole order
-- Secured it with JWT sign-in, refresh tokens, role-based permissions, request validation, and central error handling
-- Built more than 90 endpoints covering products, inventory, cart, wishlist, checkout, reviews, and PDF reports
-- Stored resized product images in Azure Blob Storage
+## Where I've worked
 
-**Built with** C#, .NET 8, ASP.NET Core Web API, Entity Framework Core, SQL Server
+**Codestore Technologies**, Software Engineer, Full Stack (May 2026 – November 2026)<br>
+Built full-stack web application modules, from REST APIs with search and filtering to reusable frontend components.
 
-### [AI Event Concierge](https://github.com/MrSharma144/AI-Event-Concierge) · [Live demo](https://ai-event-concierge-in.vercel.app/)
+**BlueStock Fintech**, Backend Developer Intern (September 2025 – November 2025)<br>
+Built and integrated 8+ Django REST APIs for a stock prediction platform with a React frontend.
 
-Describe a company event in one sentence and get back venues, costs, and the reason behind each choice.
+## What I work with
 
-- Turned free-form AI replies into structured proposals, with a fallback for any reply that can't be read
-- Gave every user a private history of their searches and proposals, behind a JWT login
+<table>
+  <tr><td><b>Frontend</b></td><td>React, React Hooks, Context API, JavaScript, Tailwind CSS, HTML, CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>C#, .NET, ASP.NET Core, Python, Django, Django REST Framework</td></tr>
+  <tr><td><b>Data</b></td><td>SQL Server, PostgreSQL, MySQL, MongoDB, Entity Framework Core, LINQ, Django ORM</td></tr>
+  <tr><td><b>Security</b></td><td>JWT, refresh tokens, role-based access control, OAuth</td></tr>
+  <tr><td><b>AI and tools</b></td><td>Gemini API, Git, Azure, Azure DevOps Boards, Vercel, Swagger, Postman</td></tr>
+</table>
 
-**Built with** React, Tailwind CSS, Python, Django REST Framework, PostgreSQL, Gemini API
+B.Tech in Computer Science & Engineering, Ajay Kumar Garg Engineering College, 2026. [190+ LeetCode problems solved](https://leetcode.com/u/MrSharma144/), more than 120 of them medium or hard.
 
-## Experience
-
-**Codestore Technologies**, Software Engineer, Full Stack (May 2026 – November 2026, on-site)
-
-- Built and maintained full-stack web application modules, from the API to the interface
-- Developed REST APIs with filtering, search, and pagination
-- Created reusable frontend components, and helped secure the application through sign-in, permissions, validation, and central error handling
-
-**BlueStock Fintech**, Backend Developer Intern (September 2025 – November 2025, remote)
-
-- Built and integrated 8+ REST APIs in Django for a stock prediction platform with a React frontend
-- Managed 1,000+ historical stock records with Django ORM, and helped make them faster to retrieve
-
-## What I use
-
-| | |
-| --- | --- |
-| **Frontend** | React, React Hooks, Context API, JavaScript, Tailwind CSS, HTML, CSS, Responsive design |
-| **Backend** | C#, .NET, ASP.NET Core, Python, Django, Django REST Framework, REST APIs |
-| **Data** | SQL, SQL Server, PostgreSQL, MySQL, MongoDB, Entity Framework Core, LINQ, Django ORM |
-| **Security** | JWT, Refresh tokens, Role-based access control, OAuth |
-| **AI** | Gemini API, LLM integration, Prompt engineering |
-| **Tools** | Git, GitHub, Azure, Azure DevOps Boards, Vercel, Swagger, Postman, VS Code |
-
-## Education
-
-**B.Tech, Computer Science & Engineering**, Ajay Kumar Garg Engineering College (2022 – 2026), CGPA 8.30
-
-190+ problems solved on [LeetCode](https://leetcode.com/u/MrSharma144/), more than 120 of them medium or hard.
+**Hiring, or building something that needs a full-stack engineer?** [Tell me about it.](mailto:prateekps0123@gmail.com)
